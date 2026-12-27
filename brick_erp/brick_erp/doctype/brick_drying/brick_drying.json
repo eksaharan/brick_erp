@@ -1,0 +1,148 @@
+{
+  "doctype": "DocType",
+  "name": "Brick Drying",
+  "module": "Brick ERP",
+  "engine": "InnoDB",
+  "creation": "2026-12-27 00:00:00.000000",
+  "modified": "2026-12-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "owner": "Administrator",
+  "track_changes": 1,
+  "allow_rename": 0,
+  "field_order": [
+    "record_date",
+    "season",
+    "moulding",
+    "input_qty",
+    "loss_qty",
+    "dry_qty",
+    "drying_area",
+    "remarks",
+    "amended_from"
+  ],
+  "fields": [
+    {
+      "fieldname": "record_date",
+      "label": "Record Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "default": "Today",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "season",
+      "label": "Season",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Brick Season",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "moulding",
+      "label": "Moulding Batch",
+      "fieldtype": "Link",
+      "reqd": 1,
+      "options": "Brick Moulding"
+    },
+    {
+      "fieldname": "input_qty",
+      "label": "Green Bricks Taken",
+      "fieldtype": "Int",
+      "reqd": 1,
+      "non_negative": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "loss_qty",
+      "label": "Drying Loss",
+      "fieldtype": "Int",
+      "reqd": 1,
+      "non_negative": 1,
+      "default": "0"
+    },
+    {
+      "fieldname": "dry_qty",
+      "label": "Dry Bricks Available",
+      "fieldtype": "Int",
+      "read_only": 1,
+      "non_negative": 1
+    },
+    {
+      "fieldname": "drying_area",
+      "label": "Drying Area",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "amended_from",
+      "label": "Amended From",
+      "fieldtype": "Link",
+      "options": "Brick Drying",
+      "read_only": 1,
+      "no_copy": 1,
+      "print_hide": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Brick Owner",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "export": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1
+    },
+    {
+      "role": "Brick Plant Manager",
+      "read": 1,
+      "report": 1,
+      "print": 1
+    },
+    {
+      "role": "Brick Production",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1
+    },
+    {
+      "role": "Brick Stores",
+      "read": 1,
+      "report": 1,
+      "print": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "export": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "issingle": 0,
+  "is_submittable": 1,
+  "autoname": "format:BDR-{#####}",
+  "naming_rule": "Expression"
+}

@@ -1,0 +1,14 @@
+{
+ "doctype":"Workspace",
+ "name":"Brick ERP",
+ "label":"Brick ERP",
+ "title":"Brick ERP",
+ "module":"Brick ERP",
+ "public":1,
+ "is_hidden":0,
+ "sequence_id":1,
+ "icon":"dashboard",
+ "content":"[{\"id\":\"brick-header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">BrickERP</span>\",\"col\":12}},{\"id\":\"brick-dash\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Operations Dashboard\",\"col\":4}}]",
+ "shortcuts":[{"label":"Operations Dashboard","link_to":"brick-erp-dashboard","type":"Page","color":"Grey"}],
+ "roles":[{"role":"Brick Owner"},{"role":"Brick Plant Manager"},{"role":"Brick Production"},{"role":"Brick Labour"},{"role":"Brick Stores"},{"role":"Brick Sales"},{"role":"Brick Accounts"},{"role":"System Manager"}]
+}

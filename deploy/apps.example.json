@@ -1,0 +1,4 @@
+[
+  {"url":"https://github.com/frappe/erpnext","branch":"version-15"},
+  {"url":"https://YOUR_GIT_HOST/YOUR_ORG/brick_erp.git","branch":"main"}
+]

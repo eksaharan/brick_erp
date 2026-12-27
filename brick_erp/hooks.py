@@ -1,0 +1,10 @@
+app_name = "brick_erp"
+app_title = "BrickERP"
+app_publisher = "BrickERP"
+app_description = "Operations and labour management for a manual zig-zag kiln"
+app_email = "admin@example.invalid"
+app_license = "Unlicensed"
+required_apps = ["erpnext"]
+before_install = "brick_erp.install.ensure_roles"
+after_install = "brick_erp.install.after_install"
+before_migrate = "brick_erp.install.ensure_roles"

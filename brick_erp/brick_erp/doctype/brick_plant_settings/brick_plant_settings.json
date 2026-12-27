@@ -1,0 +1,108 @@
+{
+  "doctype": "DocType",
+  "name": "Brick Plant Settings",
+  "module": "Brick ERP",
+  "engine": "InnoDB",
+  "creation": "2026-12-27 00:00:00.000000",
+  "modified": "2026-12-27 00:00:00.000000",
+  "modified_by": "Administrator",
+  "owner": "Administrator",
+  "track_changes": 1,
+  "allow_rename": 0,
+  "field_order": [
+    "plant_name",
+    "kiln_type",
+    "moulding_method",
+    "daily_capacity",
+    "company",
+    "location",
+    "currency"
+  ],
+  "fields": [
+    {
+      "fieldname": "plant_name",
+      "label": "Plant Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "default": "My Brick Kiln"
+    },
+    {
+      "fieldname": "kiln_type",
+      "label": "Kiln Type",
+      "fieldtype": "Data",
+      "default": "Zig-Zag",
+      "read_only": 1
+    },
+    {
+      "fieldname": "moulding_method",
+      "label": "Moulding Method",
+      "fieldtype": "Data",
+      "default": "Manual",
+      "read_only": 1
+    },
+    {
+      "fieldname": "daily_capacity",
+      "label": "Daily Green Brick Capacity",
+      "fieldtype": "Int",
+      "non_negative": 1,
+      "description": "Leave zero/blank until known."
+    },
+    {
+      "fieldname": "company",
+      "label": "ERPNext Company",
+      "fieldtype": "Link",
+      "options": "Company"
+    },
+    {
+      "fieldname": "location",
+      "label": "Plant Location",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Data",
+      "default": "INR",
+      "read_only": 1
+    }
+  ],
+  "permissions": [
+    {
+      "role": "Brick Accounts",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "export": 1
+    },
+    {
+      "role": "Brick Owner",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "export": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    },
+    {
+      "role": "Brick Plant Manager",
+      "read": 1,
+      "report": 1,
+      "print": 1
+    },
+    {
+      "role": "System Manager",
+      "read": 1,
+      "report": 1,
+      "print": 1,
+      "export": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ],
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "issingle": 1,
+  "is_submittable": 0
+}

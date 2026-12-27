@@ -1,0 +1,14 @@
+{
+ "doctype": "Page",
+ "name": "brick-erp-dashboard",
+ "page_name": "brick-erp-dashboard",
+ "title": "BrickERP Dashboard",
+ "module": "Brick ERP",
+ "standard": "Yes",
+ "system_page": 0,
+ "roles": [
+  {"role": "Brick Owner"}, {"role": "Brick Plant Manager"}, {"role": "Brick Production"},
+  {"role": "Brick Labour"}, {"role": "Brick Stores"}, {"role": "Brick Sales"},
+  {"role": "Brick Accounts"}, {"role": "System Manager"}
+ ]
+}
